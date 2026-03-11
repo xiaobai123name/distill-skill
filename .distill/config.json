@@ -1,0 +1,19 @@
+{
+  "github": {
+    "auto_push": false,
+    "default_branch": "main",
+    "repository_path": "D:/my_share/skills/my-knowledge"
+  },
+  "paths": {
+    "tech": "tech",
+    "methodology": "methodology",
+    "practices": "practices",
+    "templates": "templates"
+  },
+  "commit_message_prefix": {
+    "tech": "docs(tech): ",
+    "methodology": "docs(method): ",
+    "practices": "docs(practice): "
+  },
+  "auto_update_readme": true
+}
